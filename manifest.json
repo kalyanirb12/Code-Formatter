@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Aspect Formatter",
+  "version": "2.0",
+  "description": "Format Aspect/Ion code",
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

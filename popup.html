@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Aspect Formatter</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <h2>Aspect Formatter</h2>
+
+    <div id="status">
+        Paste code below
+    </div>
+
+    <textarea
+        id="input"
+        placeholder="Paste Aspect/Ion code..."
+    ></textarea>
+
+    <div class="buttons">
+        <button id="formatBtn">
+            Format
+        </button>
+
+        <button id="copyBtn">
+            Copy
+        </button>
+
+        <button id="clearBtn">
+            Clear
+        </button>
+    </div>
+
+    <textarea
+        id="output"
+        readonly
+        placeholder="Formatted code..."
+    ></textarea>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
